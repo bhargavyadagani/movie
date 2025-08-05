@@ -1,0 +1,5 @@
+package com.example.demo_movie_api.model;
+
+public class Movie {
+
+}

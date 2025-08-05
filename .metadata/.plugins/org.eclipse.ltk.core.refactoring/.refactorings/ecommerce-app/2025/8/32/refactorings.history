@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.example.ecommerce_app.controller.Controller&apos; to &apos;AppController&apos;&#x0A;- Original project: &apos;ecommerce-app&apos;&#x0A;- Original element: &apos;com.example.ecommerce_app.controller.Controller&apos;&#x0A;- Renamed element: &apos;com.example.ecommerce_app.controller.AppController&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Controller&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.ecommerce_app.controller{Controller.java[Controller" matchStrategy="1" name="AppController" qualified="false" references="true" similarDeclarations="false" stamp="1754290586497" textual="false" version="1.0"/>
+</session>

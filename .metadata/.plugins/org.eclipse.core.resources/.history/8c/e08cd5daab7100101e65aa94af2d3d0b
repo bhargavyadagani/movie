@@ -1,0 +1,5 @@
+package com.example.demo_theater_api.service;
+
+public class TheaterService {
+
+}
